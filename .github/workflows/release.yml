@@ -13,7 +13,7 @@ jobs:
     name: Source distribution
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v6
       - name: Build sdist
         run: uvx --from 'maturin>=1.9,<2.0' maturin sdist --manifest-path crates/cfm-py/Cargo.toml --out dist
@@ -45,7 +45,7 @@ jobs:
             target: x86_64-pc-windows-msvc
             manylinux: off
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
