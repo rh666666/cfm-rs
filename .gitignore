@@ -1,0 +1,29 @@
+# Rust 构建产物
+/target/
+**/target/
+
+# Python / uv
+.venv/
+.python-version
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# 原生扩展产物
+*.pyd
+*.pdb
+*.so
+*.dylib
+
+# 构建产物
+dist/
+build/
+*.whl
+*.tar.gz
+
+# 本地环境
+.env
+.DS_Store

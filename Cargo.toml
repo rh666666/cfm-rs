@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = ["crates/cfm-rs", "crates/cfm-py"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "Apache-2.0"
+repository = "https://github.com/rh666666/cfm-rs"
+
+[profile.release]
+lto = "thin"
+strip = true

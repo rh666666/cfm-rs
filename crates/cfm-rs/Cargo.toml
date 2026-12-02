@@ -1,0 +1,18 @@
+[package]
+name = "cfm-rs"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Pure Rust core algorithms refactored from CryptoFlyMaster"
+readme = "README.md"
+keywords = ["cryptography", "cipher", "hash"]
+
+[lib]
+name = "cfm_rs"
+path = "src/lib.rs"
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
